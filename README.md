@@ -1,2 +1,2 @@
 # Project-sk
-Developer collaboration comunity 
+Developer collaboration community 
